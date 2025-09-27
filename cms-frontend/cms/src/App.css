@@ -1,0 +1,25 @@
+/* App-level styles */
+.App {
+  min-height: 100vh;
+}
+
+/* Remove any default margins/padding that might interfere */
+.App * {
+  box-sizing: border-box;
+}
+
+/* Ensure smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+*:focus {
+  outline: 2px solid var(--primary-blue);
+  outline-offset: 2px;
+}
+
+/* Remove focus outline for mouse users */
+*:focus:not(:focus-visible) {
+  outline: none;
+}
